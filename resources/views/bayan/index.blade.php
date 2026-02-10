@@ -1,0 +1,1 @@
+<h1>we are in index blade</h1>
